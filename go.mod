@@ -6,7 +6,7 @@ require (
 	github.com/BurntSushi/toml v1.6.0
 	github.com/cloudflare/cloudflare-go/v7 v7.16.0
 	github.com/containrrr/shoutrrr v0.8.0
-	github.com/expr-lang/expr v1.18.1
+	github.com/expr-lang/expr v1.18.2
 	github.com/vishvananda/netlink v1.3.1
 	golang.org/x/sys v0.50.0
 )
